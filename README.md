@@ -101,6 +101,14 @@ Python · LightGBM · statsforecast · NeuralForecast · Chronos · pandas · Sn
 - Final model blends LightGBM (0.35) with a three-year seasonal average on COVID-repaired history (0.65), weighted down from 50/50 because the tree model's bias compounds when markets are summed. It cut MASE by 9.3% vs. the benchmark for passengers, 10.8% for revenue and 14.9% for fare, and won at every hierarchy level, region and horizon.
 - Split-conformal 80%/50% prediction intervals validated level by level (81.5% coverage for markets); region and network intervals were withheld after failing validation. Features were accepted only above a random-probe noise floor, two target leaks were found and closed, and a route-level event study showed a Super Bowl effect concentrated on the competing teams' routes and invisible at airport level. Every number in the paper is generated from pipeline outputs and reproduced from a clean rebuild. Code is private: the sponsor's data is under NDA.
 
+### [ERCOT Day-Ahead Demand Forecasting with RNNs](https://github.com/unt-akanksha/ercot-rnn-load-forecasting) | Deep learning for energy time series (UNT, Fall 2026)
+Python · PyTorch · LightGBM · statsmodels · pandas · Jupyter
+
+- Asked when recurrent networks earn their keep: forecast every hour of the next day's Texas grid demand from public data only (EIA-930 demand, ERA5 weather, archived GFS weather forecasts; 68,660 hours). Benchmarked against naive baselines, SARIMAX, LightGBM and ERCOT's own published forecast under one leak-free setup: a 10:00 forecast origin, only the weather forecasts available at that time, identical 8,448 test hours and the same tuning budget.
+- Built LSTM, GRU and Luong-attention seq2seq encoder–decoders with per-window level normalization to handle 27% demand growth, with 8-trial searches per model and 3-seed ensembles. The GRU reached MAE 1,551 MWh (MAPE 2.69%): 51% below naive, 23% below LightGBM and 38% below SARIMAX, confirmed by Diebold–Mariano tests with Holm correction. ERCOT's operational forecast stayed 29% more accurate.
+- Showed that inputs matter more than architecture: weather-forecast error adds 23% to the GRU's error, an LSTM without weather has almost 80% more error, and attention added nothing. An early prototype that appeared to match ERCOT turned out to have an easy setup (short lead time, actual weather); the realistic redesign became the standard for all models.
+- Every number in the report regenerates from one notebook, and a full retrain from scratch reproduced every result exactly.
+
 ### [Biohub Cell Tracking Tooling](https://github.com/unt-akanksha/biohub-cell-tracking-competition) | ML competition infrastructure
 Python · Kaggle CLI
 

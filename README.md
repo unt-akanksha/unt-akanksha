@@ -1,12 +1,12 @@
 <h1 align="center">Akanksha Tiwari</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Student%20at%20UNT-Data%20Science%20%7C%20Statistics%20%7C%20Analytics-0A66C2" alt="Student at UNT" />
+  <img src="https://img.shields.io/badge/MS%20Advanced%20Data%20Analytics-UNT%2C%202026-0A66C2" alt="MS Advanced Data Analytics, UNT, 2026" />
   <img src="https://img.shields.io/badge/Location-Dallas%2C%20Texas-FF6B6B" alt="Location" />
 </p>
 
 <p align="center">
-  <em>Graduate student in data analytics and operations research, transitioning toward AI engineering with a focus on machine learning systems, LLM workflows, and decision-support applications.</em>
+  <em>Data Scientist and ML Engineer with 4 years of experience in forecasting, recommendation, experimentation, and optimization, moving toward AI engineering with a focus on machine learning systems, LLM workflows, and decision-support applications.</em>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 ## About Me
 
-Graduate student at the University of North Texas with a strong foundation in statistics, operational research, and applied data science. I am actively transitioning toward AI engineering, with interest in machine learning systems, LLM-based workflows, retrieval and recommendation systems, and production-grade AI applications.
+Data Scientist with an MS in Advanced Data Analytics from the University of North Texas (Dec 2026) and a strong foundation in statistics, operational research, and applied data science. I am actively transitioning toward AI engineering, with interest in machine learning systems, LLM-based workflows, retrieval and recommendation systems, and production-grade AI applications.
 
-My background includes forecasting, multimodal retrieval, experimentation, marketing mix modeling, and optimization — with prior industry experience as a Senior Research Data Scientist and current work as a Teaching Assistant for Applied Statistics.
+My background includes forecasting, multimodal retrieval, experimentation, marketing mix modeling, and optimization — with industry experience as a Senior Research Data Scientist at dunnhumby and as a Teaching Assistant for Applied Statistics at UNT.
 
 ---
 
@@ -64,13 +64,6 @@ My background includes forecasting, multimodal retrieval, experimentation, marke
 
 ## Selected Impact
 
-### Teaching Assistant | University of North Texas
-Aug 2026 - Present
-
-- Teaching Assistant for Applied Statistics for undergraduate students.
-- Support students in statistical modeling, forecasting, experimental design, and scientific communication.
-- Help bridge theoretical concepts with practical analytical reasoning and real-world data applications.
-
 ### Senior Research Data Scientist | dunnhumby
 Jul 2022 - Nov 2025
 
@@ -88,6 +81,12 @@ Aug 2021 - Oct 2021
 
 - Analyzed multi-year campaign data to identify behavior patterns and define six high-value customer segments.
 - Built Python and SQL pipelines with validation checks to achieve 99.5% data accuracy.
+
+### Teaching Assistant, Applied Statistics | University of North Texas
+Aug 2026 - Dec 2026
+
+- Supported undergraduates in statistical modeling, forecasting, experimental design, and scientific communication.
+- Helped bridge theoretical concepts with practical analytical reasoning and real-world data applications.
 
 ---
 
@@ -154,9 +153,9 @@ Python · TensorFlow/Keras · scikit-learn
 
 ## Education
 
-- Master of Science in Advanced Data Analytics, University of North Texas
-- Master of Science in Operational Research, University of Delhi
-- B.Sc. (Hons.) in Statistics, University of Delhi
+- Master of Science in Advanced Data Analytics, University of North Texas (2026)
+- Master of Science in Operational Research, University of Delhi (2022)
+- B.Sc. (Hons.) in Statistics, University of Delhi (2020)
 - Certificate in Applications of AI Engineering, CodePath
 
 Strong quantitative foundation in statistics, optimization, and decision science.
@@ -176,8 +175,9 @@ Coursework and practical exposure included:
 
 ## Research
 
-- [RG-TTA: Regime-Guided Meta-Control for Test-Time Adaptation in Streaming Time Series](https://arxiv.org/abs/2603.27814) (arXiv:2603.27814)
-- [Regime-Calibrated Fleet Repositioning with a Spatial Queue-Regret Decomposition](https://arxiv.org/abs/2604.03883) (arXiv:2604.03883)
+- Brand, Authority, or Cost? How Persuasive Documents Shift LLM Fund Recommendations. First author, SWDSI 2027 (accepted)
+- [RG-TTA: Regime-Guided Meta-Control for Test-Time Adaptation in Streaming Time Series](https://arxiv.org/abs/2603.27814). Co-author, IEEE CCWC 2027 (accepted); arXiv:2603.27814
+- [Regime-Calibrated Fleet Repositioning with a Spatial Queue-Regret Decomposition](https://arxiv.org/abs/2604.03883). Co-author; arXiv:2604.03883
 
 ---
 

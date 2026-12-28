@@ -18,7 +18,7 @@
 
 ## About Me
 
-Data Scientist with an MS in Advanced Data Analytics from the University of North Texas (Dec 2026) and a strong foundation in statistics, operational research, and applied data science. I am actively transitioning toward AI engineering, with interest in machine learning systems, LLM-based workflows, retrieval and recommendation systems, and production-grade AI applications.
+Data Scientist with a strong foundation in statistics, operational research, and applied data science. I am actively transitioning toward AI engineering, with interest in machine learning systems, LLM-based workflows, retrieval and recommendation systems, and production-grade AI applications.
 
 My background includes forecasting, multimodal retrieval, experimentation, marketing mix modeling, and optimization — with industry experience as a Senior Research Data Scientist at dunnhumby and as a Teaching Assistant for Applied Statistics at UNT.
 
